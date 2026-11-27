@@ -37,125 +37,108 @@ HAVING condition;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
 
-```sql
--- Paste your SQL code below for Question 1
-```
+<img width="815" height="638" alt="image" src="https://github.com/user-attachments/assets/ee8088ef-72ad-42f6-8cfb-2bb331259bd8" />
+
 
 **Output:**
 
-![Output1](output.png)
+
+<img width="660" height="625" alt="image" src="https://github.com/user-attachments/assets/3af542c8-d668-45c0-9801-99b8a67ae6a4" />
+
 
 **Question 2**
----
--- Paste Question 2 here
 
-```sql
--- Paste your SQL code below for Question 2
-```
+<img width="785" height="535" alt="image" src="https://github.com/user-attachments/assets/06bf22a5-2190-480d-aa09-ecc51ef9acdb" />
+
 
 **Output:**
 
-![Output2](output.png)
+
+<img width="785" height="535" alt="image" src="https://github.com/user-attachments/assets/d87e0498-0cfa-4725-9782-695b2a8bedc1" />
+
 
 **Question 3**
----
--- Paste Question 3 here
 
-```sql
--- Paste your SQL code below for Question 3
-```
+<img width="750" height="516" alt="image" src="https://github.com/user-attachments/assets/e0dae769-3ca1-4092-a9f0-521a5add6f77" />
 
 **Output:**
 
-![Output3](output.png)
+
+<img width="578" height="482" alt="image" src="https://github.com/user-attachments/assets/a1b1b74e-835b-4b71-90b7-c0fbea84e739" />
+
 
 **Question 4**
----
--- Paste Question 4 here
 
-```sql
--- Paste your SQL code below for Question 4
-```
+<img width="578" height="482" alt="image" src="https://github.com/user-attachments/assets/b8e1ea9d-8c7f-4553-b68a-5f9559e4bac7" />
+
 
 **Output:**
 
-![Output4](output.png)
+<img width="275" height="226" alt="image" src="https://github.com/user-attachments/assets/dec790fb-384c-4fbc-8f8e-6c0e506c38e0" />
+
 
 **Question 5**
----
--- Paste Question 5 here
 
-```sql
--- Paste your SQL code below for Question 5
-```
+<img width="703" height="460" alt="image" src="https://github.com/user-attachments/assets/c027256f-f8df-4abc-953e-977aa594d93d" />
+
 
 **Output:**
 
-![Output5](output.png)
+
+<img width="703" height="460" alt="image" src="https://github.com/user-attachments/assets/af6ed62c-dcb0-4b92-8a5c-69993d634406" />
+
 
 **Question 6**
----
--- Paste Question 6 here
 
-```sql
--- Paste your SQL code below for Question 6
-```
+<img width="426" height="463" alt="image" src="https://github.com/user-attachments/assets/7b9addc9-1512-433f-b75e-c53b7ce78ff3" />
+
 
 **Output:**
 
-![Output6](output.png)
+
+<img width="306" height="296" alt="image" src="https://github.com/user-attachments/assets/c5d05c86-4f90-469f-8e10-a29677fa9b6a" />
+
 
 **Question 7**
----
--- Paste Question 7 here
 
-```sql
--- Paste your SQL code below for Question 7
-```
+
+<img width="699" height="463" alt="image" src="https://github.com/user-attachments/assets/1cc5dc3a-94d9-4b79-97bc-1fd4778fe242" />
 
 **Output:**
 
-![Output7](output.png)
+
+<img width="249" height="284" alt="image" src="https://github.com/user-attachments/assets/472f627d-c0f5-46cb-9ea3-2b3c840b3153" />
+
 
 **Question 8**
----
--- Paste Question 8 here
 
-```sql
--- Paste your SQL code below for Question 8
-```
+<img width="249" height="284" alt="image" src="https://github.com/user-attachments/assets/492a08b9-7e8b-4ff9-8fee-c68e485d64ef" />
+
 
 **Output:**
 
-![Output8](output.png)
+
+<img width="588" height="515" alt="image" src="https://github.com/user-attachments/assets/b9de9ace-c91e-41b7-8bf4-5329a706e370" />
+
 
 **Question 9**
----
--- Paste Question 9 here
 
-```sql
--- Paste your SQL code below for Question 9
-```
+<img width="588" height="515" alt="image" src="https://github.com/user-attachments/assets/b97b59c7-9e76-4d8f-ae7f-a397d2012589" />
 
 **Output:**
 
-![Output9](output.png)
+
+<img width="563" height="421" alt="image" src="https://github.com/user-attachments/assets/b490bf43-348a-40ce-8547-96883e4eff9f" />
 
 **Question 10**
----
--- Paste Question 10 here
 
-```sql
--- Paste your SQL code below for Question 10
-```
+<img width="1710" height="717" alt="image" src="https://github.com/user-attachments/assets/ea3327c6-a361-4ebd-951f-7302a47866f7" />
 
 **Output:**
 
-![Output10](output.png)
 
+<img width="547" height="514" alt="image" src="https://github.com/user-attachments/assets/15ff81a7-55d8-4133-9986-80a00880145d" />
 
 ## RESULT
 Thus, the SQL queries to implement aggregate functions, GROUP BY, and HAVING clause have been executed successfully.
